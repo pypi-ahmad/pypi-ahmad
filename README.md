@@ -51,7 +51,7 @@ The browser workbench supports single-file page selection and batches with three
 
 After conversion, the GUI extracts authorization fields from completed raw Markdown with Sol at medium reasoning effort. It saves schema-validated JSON and SQLite records for persistent review, with source quotes linked to PDF blocks and unresolved evidence flagged for review. Classification is off by default. Field extraction belongs to the GUI workflow; the CLI, library, and HTTP API remain conversion interfaces.
 
-I built DocLayout on the Apache-licensed Marker project and added the document workbench, model-backed extraction, document chat, exports, and usage cost estimates. DocLayout is an independent application and does not imply upstream endorsement.
+I built DocLayout, a document workbench with model-backed extraction, document chat, exports, and usage cost estimates.
 
 [View the DocLayout repository and installation guide](https://github.com/pypi-ahmad/DocLayout)
 
